@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "lib": ["ESNext"],
+    "strict": true,
+    "isolatedModules": true,
+    "moduleDetection": "force"
+    },
+    "exclude": ["node_modules", "dist"]
+}

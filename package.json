@@ -1,0 +1,45 @@
+{
+    "name": "typescript-express-vite-template",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build && tsc -p tsconfig.server.json",
+        "start": "node dist/server/server.js",
+        "lint": "eslint src/ client/",
+        "lint:fix": "eslint src/ client/ --fix",
+        "format": "prettier --write '{src,client}/**/*.{ts,css,html}'",
+        "format:check": "prettier --check '{src,client}/**/*.{ts,css,html}'",
+        "test": "vitest run",      
+        "test:watch": "vitest" 
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dindiongco/TypeScript-Express-Vite-Template.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/dindiongco/TypeScript-Express-Vite-Template/issues"
+    },
+    "homepage": "https://github.com/dindiongco/TypeScript-Express-Vite-Template#readme",
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/express": "^5.0.6",
+        "@types/node": "^25.6.0",
+        "eslint": "^10.2.1",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-perfectionist": "^5.9.0",
+        "prettier": "^3.8.3",
+        "typescript": "^6.0.3",
+        "typescript-eslint": "^8.58.2",
+        "vite": "^8.0.8",
+        "vitest": "4.1.5"
+    },
+    "dependencies": {
+        "express": "^5.2.1"
+    }
+}
